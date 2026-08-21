@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "jsx": "react-jsx",
+    "baseUrl": ".",
+    "paths": {
+      "@sciloom/core": ["packages/core/src/index.ts"],
+      "@sciloom/protocol": ["packages/protocol/src/index.ts"],
+      "@sciloom/schemas": ["packages/schemas/src/index.ts"],
+      "@sciloom/ui": ["packages/ui/src/index.ts"],
+      "@sciloom/ui/table": ["packages/ui/src/table.ts"],
+      "@sciloom/ui/editor": ["packages/ui/src/editor.ts"],
+      "@sciloom/ui/reader": ["packages/ui/src/reader.ts"]
+    }
+  },
+  "include": ["apps/**/*.ts", "apps/**/*.tsx", "packages/**/*.ts", "packages/**/*.tsx", "electron.vite.config.ts"]
+}

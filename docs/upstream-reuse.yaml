@@ -1,0 +1,32 @@
+- project: PASTA-ELN
+  repository: https://github.com/PASTA-ELN/pasta-eln
+  commit: ed0139a83dceb3cc55490a58b2e6b108d8aa5538
+  license: MIT
+  source: pasta_eln/backendWorker/extractor.py
+  target: packages/core/src/attachments/extractor-host.ts
+  use: extractor registry, timeout, concurrency and result allowlist
+  tests: packages/testing/src/attachments-extractor.test.ts
+- project: SampleDB
+  repository: https://github.com/sciapp/sampledb
+  commit: cb6e031efe28c5f7f53146c883dbe74be69b31c8
+  license: MIT
+  source: sampledb/logic/schemas/data_diffs.py
+  target: packages/core/src/versioning/structured-diff.ts
+  use: recursive structured diff and baseline validation
+  tests: packages/testing/src/structured-diff.test.ts
+- project: LaminDB
+  repository: https://github.com/laminlabs/lamindb
+  commit: e1f94e22f0326953ce16190304df19a7a5c96691
+  license: Apache-2.0
+  source: lamindb/models/_is_versioned.py
+  target: packages/core/src/versioning/version-family.ts
+  use: immutable version family and latest-head selection
+  tests: packages/testing/src/version-family.test.ts
+- project: PapaParse
+  repository: https://github.com/mholt/PapaParse
+  commit: v5.5.4
+  license: MIT
+  source: runtime dependency
+  target: packages/core/src/inventory.ts
+  use: strict RFC-4180 CSV parsing and row-level parse errors
+  tests: packages/testing/src/sample-v1.test.ts
